@@ -242,4 +242,10 @@ If you find our work useful, please cite it in your research:
 This repository is part of our submission to ICDE-2023.  
 
 ## Questions
-For any questions please contact us at:<br/> hussein.abdallah@mail.concordia.ca, waleed.afandi@mail.concordia.ca, essam.mansour@concordia.ca  
+For any questions please contact us at:<br/> hussein.abdallah@mail.concordia.ca, waleed.afandi@mail.concordia.ca, essam.mansour@concordia.ca
+
+## License
+
+Copyright 2026 Concordia Data Systems (CoDS) Lab, Concordia University, and the authors. Licensed under the [Apache License 2.0](LICENSE).
+
+Third-party code keeps its original license, including the MorsE and RGCN code in `GMLaaS/models`.
