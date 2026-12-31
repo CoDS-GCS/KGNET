@@ -1,14 +1,20 @@
-# KGNET: An AI-Enabled KG Engine
-<p align="center" width="100%">
-<img alt="kgnet_architecture" src="docs/imgs/kgnet.jpg" width="90%"/>
-<p>
+# KGNet: A GML-Enabled Knowledge Graph Platform
 
-<div style="text-align: justify">
-<p style="text-align: justify">KGNet is an AI-enabled platform that supports graph machine learning tasks via GNN-enabled SPARQL queries and question answering via LLMs on top of existing large-scale knowledge graphs. KGNet automates the training and inference of GNN models on a KG by identifying a task-oriented subgraph. This helps reduce the task-irrelevant KG triples for better scalability and accuracy. While training a GNN model on KG, KGNet collects metadata of trained models in the form of an RDF graph called KGMeta, which is interlinked with the relevant subgraphs in KG. Finally, all trained models are accessible via a SPARQL-like query and decomposed into embedding subcomponents for query-aware inference. We call it a GNN-enabled query and refer to it as SPARQLML. KGNet supports SPARQLML on top of existing RDF engines as an interface for querying and inferencing over KGs using GML models. The development of KGNet poses research opportunities in several areas, including meta-sampling for identifying task-specific subgraphs, GML pipeline automation with computational constraints, such as limited time and memory budget, and SPARQLML query optimization. KGNet supports different GML tasks, such as node classification, link prediction, and semantic entity matching. We evaluated KGNet using two real KGs of different application domains. Compared to training on the entire KG, KGNet significantly reduced training time and memory usage while maintaining comparable accuracy.</p></div>
+KGNet adds graph machine learning (GML) to existing RDF engines. It trains models on a knowledge graph for tasks such as node classification and link prediction. You then use these models inside a SPARQL-like query, called SPARQL-ML.
+
+**Paper:** [Towards a GML-Enabled Knowledge Graph Platform](https://doi.org/10.1109/ICDE55515.2023.00225), ICDE 2023. [arXiv](https://arxiv.org/abs/2303.02166)
+
+**Main result:** KGNet trains each model on a task-specific subgraph, not on the full graph. For node classification, this reduces memory by at least 22% and training time by at least 27%, with better accuracy.
+
+[Demo video](#sparql-ml-demo-video) | [Installation](#installation) | [Quickstart](#quickstart) | [Citation](#citing-our-work)
+
+<p align="center">
+<img alt="KGNet architecture" src="docs/imgs/kgnet.jpg" width="90%"/>
+</p>
 
 ## Sub systems:
 * <a href ="https://github.com/CoDS-GCS/KGTOSA" target="_blank">KGTOSA</a>: The task-oriented training manager for HGNN, published at ICDE 2024.
-* <a href="https://github.com/CoDS-GCS/KG-WISE" target="_blank">KGWISE</a>: The query-aware inference manager for HGNN, under review.
+* <a href="https://github.com/CoDS-GCS/KG-WISE" target="_blank">KG-WISE</a>: The query-aware inference manager for HGNN, published at ICDE 2026.
 
 ## SPARQL-ML Demo Video
 <a href="https://youtu.be/fUeY4Cj_R5I" target="_blank"><img alt="SPARQL-ML Demo" src="docs/imgs/SPARQLML-Demo.png" width="300"/></a>
@@ -238,9 +244,6 @@ If you find our work useful, please cite it in your research:
   year={2024},
 }
 ```
-## Publicity
-This repository is part of our submission to ICDE-2023.  
-
 ## Questions
 For any questions please contact us at:<br/> hussein.abdallah@mail.concordia.ca, waleed.afandi@mail.concordia.ca, essam.mansour@concordia.ca
 
